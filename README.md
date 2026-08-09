@@ -66,8 +66,8 @@ projeto/
 Clone o repositório:
 
 ```bash
-git clone [URL_DO_REPOSITORIO]
-cd [NOME_DO_REPOSITORIO]
+git clone https://github.com/NunesJulian/Filtro-de-Kalman
+cd Filtro-de-Kalman
 ```
 
 Opcionalmente, crie um ambiente virtual.
